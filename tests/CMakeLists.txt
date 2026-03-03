@@ -15,5 +15,8 @@ target_link_libraries(main_tests
   askeladd
   Catch2::Catch2WithMain)
 
+target_compile_definitions(main_tests
+  PRIVATE TEST_SCRIPT_DIR="${CMAKE_CURRENT_SOURCE_DIR}/scripts/")
+
 include(Catch)
 catch_discover_tests(main_tests)
